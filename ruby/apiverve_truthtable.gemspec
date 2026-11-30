@@ -2,12 +2,12 @@
 
 Gem::Specification.new do |spec|
   spec.name          = "apiverve_truthtable"
-  spec.version       = "1.2.6"
+  spec.version       = "1.2.7"
   spec.authors       = ["APIVerve"]
   spec.email         = ["hello@apiverve.com"]
 
   spec.summary       = "Truth Table Generator API - Ruby Client"
-  spec.description   = "Truth Table Generator creates complete truth tables for boolean expressions with support for AND, OR, NOT, XOR, NAND, and NOR operators."
+  spec.description   = "Truth Table Generator creates complete truth tables for boolean expressions with support for AND, OR, NOT, XOR, NAND, NOR, implication (->) and biconditional (<->) operators."
   spec.homepage      = "https://apiverve.com/marketplace/truthtable?utm_source=ruby&utm_medium=referral&utm_content=homepage"
   spec.license       = "MIT"
   spec.required_ruby_version = ">= 2.7.0"
