@@ -11,7 +11,7 @@ namespace APIVerve.API.TruthTableGenerator
     public class TruthTableGeneratorQueryOptions
     {
         /// <summary>
-        /// Boolean expression using A-Z variables and operators (AND, OR, NOT, XOR, NAND, NOR)
+        /// Boolean expression using A-Z variables and operators (AND, OR, NOT, XOR, NAND, NOR, IMPLIES/->, IFF/XNOR/<->); adjacent variables such as AB mean AND
         /// </summary>
         [JsonProperty("expression")]
         public string Expression { get; set; }

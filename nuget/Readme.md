@@ -1,7 +1,7 @@
 Truth Table Generator API
 ============
 
-Truth Table Generator creates complete truth tables for boolean expressions with support for AND, OR, NOT, XOR, NAND, and NOR operators.
+Truth Table Generator creates complete truth tables for boolean expressions with support for AND, OR, NOT, XOR, NAND, NOR, implication (->) and biconditional (<->) operators.
 
 
 [![NuGet version](https://img.shields.io/nuget/v/APIVerve.API.TruthTableGenerator.svg)](https://www.nuget.org/packages/APIVerve.API.TruthTableGenerator)
