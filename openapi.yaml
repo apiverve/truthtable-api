@@ -3,7 +3,8 @@ info:
   title: Truth Table Generator
   description: >-
     Truth Table Generator creates complete truth tables for boolean expressions
-    with support for AND, OR, NOT, XOR, NAND, and NOR operators.
+    with support for AND, OR, NOT, XOR, NAND, NOR, implication (->) and
+    biconditional (<->) operators.
   termsOfService: https://apiverve.com/terms/
   contact:
     name: APIVerve Support
@@ -29,7 +30,8 @@ paths:
           required: true
           description: >-
             Boolean expression using A-Z variables and operators (AND, OR, NOT,
-            XOR, NAND, NOR)
+            XOR, NAND, NOR, IMPLIES/->, IFF/XNOR/<->); adjacent variables such
+            as AB mean AND
           example: A AND B OR C
       responses:
         '200':

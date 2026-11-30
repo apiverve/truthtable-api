@@ -1,6 +1,6 @@
 # [Truth Table Generator API](https://apiverve.com/marketplace/truthtable?utm_source&#x3D;github&amp;utm_medium&#x3D;referral&amp;utm_content&#x3D;readme)
 
-Truth Table Generator creates complete truth tables for boolean expressions with support for AND, OR, NOT, XOR, NAND, and NOR operators.
+Truth Table Generator creates complete truth tables for boolean expressions with support for AND, OR, NOT, XOR, NAND, NOR, implication (-&gt;) and biconditional (&lt;-&gt;) operators.
 
 The Truth Table Generator API provides a simple, reliable way to integrate truth table generator functionality into your applications. Built for developers who need production-ready truth table generator capabilities without the complexity of building from scratch.
 
