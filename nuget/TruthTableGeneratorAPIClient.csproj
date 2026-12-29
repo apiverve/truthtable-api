@@ -12,9 +12,9 @@
 
     <PackageRequireLicenseAcceptance>False</PackageRequireLicenseAcceptance>
     <PackageReadmeFile>Readme.md</PackageReadmeFile>
-    <PackageProjectUrl>https://apiverve.com/marketplace/truthtable?utm_source=nuget&amp;utm_medium=referral&amp;utm_content=homepage</PackageProjectUrl>
+    <PackageProjectUrl>https://apiverve.com/marketplace/truthtable?utm_source&#x3D;nuget&amp;utm_medium&#x3D;referral&amp;utm_content&#x3D;homepage</PackageProjectUrl>
     <SignAssembly>False</SignAssembly>
-    <Description>Truth Table Generator creates complete truth tables for boolean expressions with support for AND, OR, NOT, XOR, NAND, NOR, implication (->) and biconditional (<->) operators.</Description>
+    <Description>Truth Table Generator creates complete truth tables for boolean expressions with support for AND, OR, NOT, XOR, NAND, NOR, implication (-&gt;) and biconditional (&lt;-&gt;) operators.</Description>
     <RepositoryUrl>https://github.com/apiverve/truthtable-api</RepositoryUrl>
     <RepositoryType>git</RepositoryType>
     <PackageTags>truth-table;boolean-logic;logic-gates;AND;OR;api;rest;http;client;apiverve;wrapper;sdk</PackageTags>
